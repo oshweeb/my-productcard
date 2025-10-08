@@ -1,0 +1,127 @@
+:root {
+  font-family: 'Inter', system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.6;
+  font-weight: 400;
+  font-size: 16px;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  --color-primary: #2563eb;      
+  --color-primary-hover: #1e40af;  
+  --color-bg: #f9fafb;           
+  --color-text: #111827;           
+  --color-muted: #6b7280;         
+  --color-border: #e5e7eb;         
+  --color-surface: #ffffff;
+
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 2rem;
+
+  --transition: all 0.3s ease;
+
+  color: var(--color-text);
+  background-color: var(--color-bg);
+}
+
+a {
+  font-weight: 500;
+  color: var(--color-primary);
+  text-decoration: underline;
+  transition: color var(--transition);
+}
+a:hover,
+a:focus {
+  color: var(--color-primary-hover);
+}
+
+body {
+  margin: 0;
+  padding: var(--space-md);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  transition: background-color var(--transition), color var(--transition);
+}
+
+h1 {
+  font-size: 2.5rem;
+  line-height: 1.2;
+  margin-bottom: var(--space-md);
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 0.5rem;
+  background-color: var(--color-primary);
+  color: white;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: var(--transition);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+button:hover {
+  background-color: var(--color-primary-hover);
+}
+button:focus,
+button:focus-visible {
+  outline: 3px solid var(--color-primary-hover);
+  outline-offset: 2px;
+}
+
+.container {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 0.75rem;
+  padding: var(--space-lg);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  max-width: 600px;
+  width: 100%;
+}
+
+@media (max-width: 600px) {
+  h1 {
+    font-size: 2rem;
+  }
+
+  button {
+    width: 100%;
+  }
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    --color-bg: #f9fafb;
+    --color-surface: #ffffff;
+    --color-text: #111827;
+    --color-primary: #2563eb;
+    --color-primary-hover: #1e40af;
+    --color-border: #e5e7eb;
+  }
+
+  button {
+    background-color: var(--color-primary);
+    color: #fff;
+  }
+
+  button:hover {
+    background-color: var(--color-primary-hover);
+  }
+}
